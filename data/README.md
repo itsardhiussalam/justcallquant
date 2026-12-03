@@ -1,0 +1,1 @@
+File data berisi raw data ataupun process data semacam data lake

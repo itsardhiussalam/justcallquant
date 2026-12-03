@@ -1,0 +1,20 @@
+[project]
+name = "justcallquant"
+version = "0.1.0"
+description = "Quantitative research and market data engineering toolkit."
+readme = "README.md"
+authors = [
+    { name = "itsardhiussalam", email = "ardhiussalam06@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
